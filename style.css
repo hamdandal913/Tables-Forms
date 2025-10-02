@@ -1,0 +1,21 @@
+div{
+    display: flex;
+    justify-content: space-evenly;
+    margin: 10px;
+    padding: 10px;
+    background-color: rgb(100, 100, 100);
+}
+a{
+    font-size: large;
+    color: rgb(169, 223, 159);
+    text-decoration: none;
+}
+a:hover{
+    color: beige;
+}
+label{
+    display: block;
+}
+h1{
+    text-align: center;
+}
